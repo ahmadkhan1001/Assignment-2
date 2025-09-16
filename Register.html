@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <title>Registeration Form </title>
+</head>
+<body>
+    <header>
+         <div id="reg">
+         <table border="1"  style="margin: auto;"  cellpadding="10" cellspacing="2" > 
+                <tr>
+                    <th><b>Order<span style="background-color: coral; writing-mode: sideways-lr; " >.UK</span></b></th>
+                    <th><a href="Home.html#home">Home</a></th>
+                    <th><a href="About.html#about">About</a></th>
+                    <th><a href="Contact.html#contact">Contact</a></th>
+                    <th><a href="Gallery.html#gallery">Gallery</a></th>
+                    <th><a href="Media.html#media">Media</a></th>    
+                    <th><a href="Login.html#login">Login</a></th>
+                    <th><a href="">Register</a></th>
+                    <th><a href="Table.html#table">Table</a></th>                 
+                </tr>
+            </table>
+            </div>
+            <hr>
+
+    </header>
+    <main>
+        <section>
+            <div style="text-align: center;">
+                <h1 >Register Form</h1><hr>
+                <h2 id="notauser">Please Register to Continue</h2>
+                <h5>All the Fields are Required</h5>
+                <hr>
+            </div>
+            <fieldset style="width: 500px; margin: auto; padding: 10px;">
+                <legend >Register Form</legend>
+                <form>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" name="Full Name:" id="name" placeholder="Enter full Name" required><br><br>
+                    <label for="Email">Email:</label><br>
+                    <input type="email" name="E-mail:" id="Email" placeholder="Email" required><br><br>
+                    <label for="pas">Password:</label><br>
+                    <input type="password" name="Password:" id="pas" placeholder="Password" required><br><br>
+                    <label for="age">Age:</label><br>
+                    <input type="number" name="Age:" id="age"  required max="100" min="0"><br><br>
+                    <label for="DOB">Date of Birth</label><br>
+                    <input type="datetime-local" name="Date of Birth:" id="DOB" required><br><br>
+                    <label>Gender:</label><br>
+                    <label>Male</label>
+                    <input type="radio" name="Gender:" value="Male" required><br>
+                    <label>Fe-male</label>
+                    <input type="radio" name="Gender:" value="Fe-male" required><br>
+                    <label>Other</label>
+                    <input type="radio" name="Gender:" value="Other" required><br><br>
+                    <label>Hobbies:</label><br>
+                    <label>Sports</label>
+                    <input type="checkbox" name="Hobbies:" value="Sports" required><br>
+                    <label for="">Cricket</label>
+                    <input type="checkbox" name="Hobbies:" value="Cricket" required><br>
+                    <label for="">Football</label>
+                    <input type="checkbox" name="Hobbies:" value="Football" required><br>
+                    <label for="">Hockey</label>
+                    <input type="checkbox" name="Hobbies:" value="Hockey" required><br>
+                    <label for="">Gardening</label>
+                    <input type="checkbox" name="Hobbies:" value="Gardening" required><br><br>
+
+                    <label for="country">Select Country:</label><br>
+                    <select name="Country:" id="country" required>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="India">India</option>
+                        <option value="Bangladesh">Bangladesh</option>
+                        <option value="Sri Lanka">Sri Lanka</option>
+                        <option value="Nepal">Nepal</option>
+                        <option value="Afghanistan">Afghanistan</option>
+                        </select><br><br>
+
+                        <label for="0">Upload Your Photo:</label><br>
+                        <input type="file" name="Your Photo:" id="0"><br><br>
+                        <button type="reset">Reset</button>
+                        <button type="submit">Submit</button><br><br>
+
+                        <a href="Login.html#1">Already A User?</a>      
+                </form>
+            </fieldset>
+            <hr>
+        </section>
+    </main>
+    <footer style="text-align: center;">
+        <p>Copyright &copy; 2024 Alrights Reserved</p>
+    </footer>
+</body>
+</html>
